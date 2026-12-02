@@ -1,1 +1,11 @@
-echo "JWT_SECRET=super_long_random_value_9843jf9384jf9384jf9" > .env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+.env
+instance/
+_legacy_backup/
+.DS_Store
